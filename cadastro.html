@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title> Login - Robotic Studies </title>
+  <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body class="cadastro_page">
+    <header>
+        <img src="./imagens/EducaKit.jpg" alt="logo_plataforma2" id="logo-aulas">
+        <nav>
+      <ul>
+        <li><a href="./index.html" onclick="mostrarSecao('home')">Home</a></li>
+        <li><a href="./aulas.html" onclick="mostrarSecao('aulas')">Aulas</a></li>
+        <li><a href="./projetos.html" onclick="mostrarSecao('projetos')">Projetos</a></li>
+        <li><a href="./ideia.html" onclick="mostrarSecao('ideias')">Ideias</a></li>
+        <li><a href="./kits.html" onclick="mostrarSecao('kits')">Kits</a></li>
+        <li><a href="./comunidades.html" onclick="mostrarSecao('comunidades')">Comunidades</a></li>
+        <li><a href="./perfill.html" onclick="mostrarSecao('perfil')">Perfil</a></li>
+      </ul>
+    </nav>
+    </header>
+    <div class="login_container">
+        <h2>Cadastro</h2>
+        <form action="cadastro.php" method="post">
+            <div class="input group">
+                <label for="nome">Nome Completo</label><br>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required><br><br>
+            </div>
+            
+            <div class="input group">
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" placeholder="Digite seu email" required><br><br>
+            </div>
+
+            <div class="input group">
+                <label for="senha">Senha</label><br>
+                <input type="password" id="senha" name="senha" placeholder="Digite uma senha" required><br><br>
+            </div>
+            <button class="login-botao" onclick="window.location.href='index.html'">Enviar</button>
+        </form>
+            
+    
+</body>
+</html>
+  
